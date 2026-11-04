@@ -16,7 +16,7 @@ def arguments(dimension):
     parser.add_argument("--probes", type=int, default=3)
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--workers", type=int, default=1)
-    parser.add_argument("--morpho-grid", type=int, default=65 if dimension == 2 else 32)
+    parser.add_argument("--morpho-grid", type=int, default=64 if dimension == 2 else 32)
     parser.add_argument(
         "--morpho-order",
         type=int,
