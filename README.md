@@ -15,10 +15,6 @@
 pip install fdtd.py
 ```
 
-## Supported Python versions
-
-Python 3.9 through 3.15.
-
 ## Example
 ```python
 
@@ -52,23 +48,6 @@ print("Running simulation...")
 grid.run(n_steps=5000)
 v_detector.plot()
 grid.plot_geometry()
-```
-
-
-## Documentation
-
-Read the [published documentation](https://tiagovla.github.io/fdtd.py/).
-
-Preview the MkDocs Material site locally:
-
-```bash
-uv run --extra docs mkdocs serve
-```
-
-Build the documentation with validation:
-
-```bash
-uv run --extra docs mkdocs build --strict
 ```
 
 ### References

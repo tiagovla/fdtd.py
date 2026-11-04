@@ -2,16 +2,32 @@ site_name: fdtd.py
 site_description: Finite-difference time-domain electromagnetic simulations
 site_url: https://tiagovla.github.io/fdtd.py/
 repo_url: https://github.com/tiagovla/fdtd.py
+edit_uri: edit/master/docs/
+
+hooks:
+  - scripts/build_theory.py
 
 nav:
   - Home: index.md
-  - API reference: api.md
+  - API reference:
+      - Overview: api.md
+      - Grid: api/grid.md
+      - Objects: api/objects.md
+      - Materials: api/materials.md
+      - Sources: api/sources.md
+      - Waveforms: api/waveforms.md
+      - Detectors: api/detectors.md
+      - Boundaries: api/boundaries.md
+      - Circuit elements: api/circuits.md
+  - Theory: theory/index.md
 
 theme:
   name: material
   features:
     - navigation.instant
+    - navigation.instant.progress
     - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
     - navigation.top
     - navigation.footer
@@ -44,10 +60,23 @@ plugins:
           options:
             docstring_style: numpy
             members_order: source
-            show_if_no_docstring: true
+            show_if_no_docstring: false
             show_root_heading: true
             show_root_full_path: false
             show_source: false
 
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - pymdownx.highlight:
+      pygments_lang_class: true
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+
 extra_css:
   - extra.css
+
+extra_javascript:
+  - assets/javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js

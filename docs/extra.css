@@ -1,71 +1,74 @@
 :root,
 [data-md-color-scheme="default"] {
-  --md-primary-fg-color: #17243a;
-  --md-primary-fg-color--light: #263c5b;
-  --md-primary-fg-color--dark: #101a2b;
+  color-scheme: light;
+  --md-primary-fg-color: #18324b;
+  --md-primary-fg-color--light: #274964;
+  --md-primary-fg-color--dark: #10263a;
   --md-accent-fg-color: #087f8c;
   --md-typeset-a-color: #087f8c;
 }
 
 [data-md-color-scheme="slate"] {
-  --md-primary-fg-color: #111d31;
-  --md-primary-fg-color--light: #1c314c;
-  --md-primary-fg-color--dark: #0a1220;
+  color-scheme: dark;
+  --md-primary-fg-color: #10263a;
+  --md-primary-fg-color--light: #19364d;
+  --md-primary-fg-color--dark: #091a2a;
   --md-accent-fg-color: #55d6cf;
   --md-typeset-a-color: #72e2dc;
-  --md-default-bg-color: #0b1220;
-  --md-default-bg-color--light: #111b2b;
-  --md-default-bg-color--lighter: #17243a;
-  --md-code-bg-color: #111b2b;
 }
 
 .md-header {
-  background: linear-gradient(110deg, #111a2c 0%, #172b43 58%, #123544 100%);
+  background: #142b40;
 }
 
 .md-tabs {
-  background: #14243a;
+  background: #142b40;
 }
 
-.md-main__inner {
-  max-width: 84rem;
+.md-grid {
+  max-width: 80rem;
+}
+
+.md-typeset {
+  line-height: 1.65;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-weight: 650;
+  letter-spacing: -0.025em;
 }
 
 .md-typeset h1 {
-  font-weight: 750;
-  letter-spacing: -0.035em;
-}
-
-.md-typeset h2,
-.md-typeset h3 {
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  font-size: clamp(2rem, 4vw, 2.75rem);
 }
 
 .md-typeset h2 {
-  margin-top: 2em;
-}
-
-.md-search__form {
-  border-radius: 0.7rem;
+  margin-top: 1.6em;
 }
 
 .md-typeset pre,
-.md-typeset .admonition,
-.md-typeset details {
-  border-radius: 0.7rem;
-}
-
-.md-typeset .admonition,
-.md-typeset details {
-  box-shadow: 0 4px 18px rgb(10 20 35 / 8%);
+.md-search__form {
+  border-radius: 0.55rem;
 }
 
 .md-typeset code {
-  border-radius: 0.3rem;
+  border-radius: 0.25rem;
 }
 
-[data-md-color-scheme="slate"] .md-typeset .admonition,
-[data-md-color-scheme="slate"] .md-typeset details {
-  box-shadow: 0 4px 18px rgb(0 0 0 / 18%);
+.md-content__inner > p:first-of-type img {
+  border-radius: 0.85rem;
+  display: block;
+  width: 100%;
+}
+
+.md-typeset .grid.cards > ul > li {
+  border-radius: 0.6rem;
+  transition: border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover {
+  border-color: var(--md-accent-fg-color);
+  box-shadow: 0 0.2rem 0.8rem rgb(15 35 55 / 10%);
 }

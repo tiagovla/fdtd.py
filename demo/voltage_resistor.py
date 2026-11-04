@@ -35,7 +35,7 @@ WHAT IS DEFINED BELOW
 All object coordinates are in meters. Bounding boxes use the order
 (x_min, y_min, z_min, x_max, y_max, z_max).
 
-Run:  uv run --extra plot examples/voltage_resistor.py
+Run:  uv run --extra plot demo/voltage_resistor.py
 """
 
 import argparse
@@ -179,6 +179,7 @@ def main():
     )
     parser.add_argument("--steps", type=int, default=5000)
     parser.add_argument("--courant-factor", type=float, default=0.9)
+    parser.add_argument("--no-plot", action="store_true")
     args = parser.parse_args()
     if args.steps < 1:
         parser.error("--steps must be positive")
@@ -187,14 +188,15 @@ def main():
     result = simulate(
         args.steps,
         courant_factor=args.courant_factor,
-        progress=True,
+        progress=not args.no_plot,
     )
-    fig = plot_comparison(result)
-    geometry = plot_geometry(result)
-    plt = pyplot()
-    plt.show()
-    plt.close(geometry.figure)
-    plt.close(fig)
+    if not args.no_plot:
+        fig = plot_comparison(result)
+        geometry = plot_geometry(result)
+        plt = pyplot()
+        plt.show()
+        plt.close(geometry.figure)
+        plt.close(fig)
     error = result.error
     print(
         f"Completed {result.grid.current_time_step} steps; "

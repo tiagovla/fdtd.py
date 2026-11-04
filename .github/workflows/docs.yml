@@ -22,6 +22,9 @@ jobs:
         with:
           version: "0.13.0"
           enable-cache: true
+      - uses: wtfjoke/setup-tectonic@v3
+        with:
+          tectonic-version: "0.17.0"
       - name: Build documentation
         run: uv run --locked --python 3.13 --extra docs mkdocs build --strict
       - name: Configure GitHub Pages

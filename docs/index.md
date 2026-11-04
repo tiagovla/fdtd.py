@@ -1,7 +1,9 @@
-# fdtd.py
+# Electromagnetic simulations in Python
 
-fdtd.py is a Python library for finite-difference time-domain (FDTD)
-electromagnetic simulations.
+![Wavefronts scatter around a dielectric on a discrete field grid.](assets/banner.svg)
+
+Build three-dimensional electromagnetic simulations with Python. Define the
+grid, materials, sources, and detectors, then follow the fields over time.
 
 ## Install
 
@@ -9,12 +11,26 @@ electromagnetic simulations.
 pip install fdtd.py
 ```
 
-## Get started
+## Explore
 
-The [README example](https://github.com/tiagovla/fdtd.py#example) shows a
-voltage source, resistor, and field detectors in a simulation. See the
-[API reference](api.md) for the package's public classes and their parameters.
+<div class="grid cards" markdown>
 
-## Theory note
+- **Simulation example**
 
-Read the [FDTD theory note](theory/fdtd.pdf) or its [TeX source](theory/fdtd.tex).
+    Build a grid, add a voltage source and resistor, then record the fields.
+
+    [Open the example](https://github.com/tiagovla/fdtd.py#example)
+
+- **API reference**
+
+    Browse the grid, objects, sources, detectors, boundaries, and circuit elements.
+
+    [Browse the API](api.md)
+
+- **Theory**
+
+    Read how the Yee grid, update coefficients, and lumped elements are derived.
+
+    [Read the theory note](theory/index.md)
+
+</div>
