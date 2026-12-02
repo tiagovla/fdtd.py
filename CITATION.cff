@@ -3,7 +3,7 @@ title: FDTD Framework for Electromagnetic Simulations
 authors:
   - family-names: Amorim
     given-names: Tiago Vilela Lima
-version: 0.0.3
+version: 0.1.0
 url: https://github.com/tiagovla/fdtd.py
 repository-code: https://github.com/tiagovla/fdtd.py
 license: MIT
