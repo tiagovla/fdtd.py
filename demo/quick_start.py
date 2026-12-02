@@ -4,7 +4,7 @@ from fdtd import Brick, Grid, Material, Resistor, SineWaveform
 from fdtd import VoltageDetector as VDetector
 from fdtd import VoltageSource as VSource
 
-PEC = Material(name="PEC", sigma_m=1e10)
+PEC = Material(name="PEC", sigma_e=1e10)
 grid = Grid(shape=(10, 10, 10), spacing=1e-3, courant_factor=0.9)
 
 print("Creating objects...")
