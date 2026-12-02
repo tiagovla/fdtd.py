@@ -5,7 +5,7 @@ repo_url: https://github.com/tiagovla/fdtd.py
 edit_uri: edit/master/docs/
 
 hooks:
-  - scripts/build_theory.py
+  - docs/hooks/build_theory.py
 
 nav:
   - Home: index.md
