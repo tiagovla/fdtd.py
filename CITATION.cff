@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: FDTD Framework for Electromagnetic Simulations
+authors:
+  - family-names: Amorim
+    given-names: Tiago Vilela Lima
+version: 0.0.3
+url: https://github.com/tiagovla/fdtd.py
+repository-code: https://github.com/tiagovla/fdtd.py
+license: MIT
+abstract: FDTD Framework for Electromagnetic Simulations.
